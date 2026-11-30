@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Token 用量</title>
+  <style>
+    :root { color-scheme: light dark; }
+    :root[data-theme="dark"] { color-scheme: dark; }
+    :root[data-theme="light"] { color-scheme: light; }
+    body {
+      margin: 0;
+      padding: 14px;
+      font: 14px/1.45 system-ui, sans-serif;
+      color: var(--color-text-primary, CanvasText);
+      background: var(--color-background-primary, Canvas);
+    }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    h1 { margin: 0; font-size: 17px; }
+    button { padding: 3px 10px; border: 1px solid GrayText; border-radius: 6px; font: inherit; }
+    dl { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; margin: 12px 0 0; }
+    dl[hidden] { display: none; }
+    dt { overflow-wrap: anywhere; }
+    dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+    dt:first-child, dd:nth-child(2) { font-weight: 700; }
+    p { margin: 10px 0 0; color: var(--color-text-secondary, CanvasText); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <header><h1>Token 用量</h1><button id="refresh" type="button" disabled>刷新</button></header>
+  <dl id="metrics" aria-label="累计 Token 用量" hidden>
+    <dt>累计 Token</dt><dd id="total_tokens"></dd>
+    <dt>输入</dt><dd id="input_tokens"></dd>
+    <dt>缓存输入</dt><dd id="cached_input_tokens"></dd>
+    <dt>未缓存输入</dt><dd id="uncached_input_tokens"></dd>
+    <dt>缓存命中率</dt><dd id="cache_hit_percent"></dd>
+    <dt>输出</dt><dd id="output_tokens"></dd>
+    <dt>推理输出</dt><dd id="reasoning_output_tokens"></dd>
+    <dt>上下文</dt><dd id="context"></dd>
+  </dl>
+  <p id="status" role="status">正在读取当前聊天的用量…</p>
+  <script>
+    const metrics = document.getElementById("metrics");
+    const status = document.getElementById("status");
+    const refreshButton = document.getElementById("refresh");
+    const count = new Intl.NumberFormat("zh-CN");
+    const clock = new Intl.DateTimeFormat("zh-CN", { timeStyle: "medium" });
+    const pending = new Map();
+    let nextId = 0;
+    let timer;
+    let threadId;
+    let refreshAvailable = false;
+    let refreshing = false;
+
+    function send(message) {
+      window.parent.postMessage({ jsonrpc: "2.0", ...message }, "*");
+    }
+
+    function request(method, params) {
+      const id = ++nextId;
+      return new Promise((resolve, reject) => {
+        const timeout = setTimeout(() => {
+          pending.delete(id);
+          reject(new Error("连接超时"));
+        }, 9500);
+        pending.set(id, { resolve, reject, timeout });
+        send({ id, method, params });
+      });
+    }
+
+    function render(result) {
+      const usage = result?.structuredContent;
+      if (result?.isError || !usage?.thread_id || (threadId && threadId !== usage.thread_id)) {
+        status.textContent = "暂时无法读取这个聊天的用量。";
+        return;
+      }
+      threadId = usage.thread_id;
+      refreshButton.disabled = !refreshAvailable;
+      if (usage.status === "waiting") {
+        if (metrics.hidden) status.textContent = "等待这个聊天的首条用量记录。";
+        return;
+      }
+      if (usage.status !== "ready") return;
+
+      for (const key of ["total_tokens", "input_tokens", "cached_input_tokens",
+        "uncached_input_tokens", "output_tokens", "reasoning_output_tokens"]) {
+        document.getElementById(key).textContent = count.format(usage[key]);
+      }
+      document.getElementById("cache_hit_percent").textContent =
+        usage.cache_hit_percent.toFixed(1) + "%";
+      const contextLimit = usage.context_window_tokens;
+      document.getElementById("context").textContent = contextLimit > 0
+        ? count.format(usage.context_used_tokens) + " / " + count.format(contextLimit) +
+          " (" + Math.min(100, usage.context_used_tokens * 100 / contextLimit).toFixed(1) + "%)"
+        : "—";
+      metrics.hidden = false;
+      const updated = new Date(usage.updated_at);
+      const time = Number.isNaN(updated.getTime()) ? "" : "记录于 " + clock.format(updated) + " · ";
+      status.textContent = time + (refreshAvailable ? "每 5 秒刷新" : "用量快照");
+    }
+
+    async function refresh() {
+      if (!threadId || !refreshAvailable || refreshing || document.hidden) return;
+      refreshing = true;
+      refreshButton.disabled = true;
+      try {
+        render(await request("tools/call", {
+          name: "refresh_token_usage", arguments: { thread_id: threadId }
+        }));
+      } catch {
+        status.textContent = "刷新失败，稍后重试。";
+      } finally {
+        refreshing = false;
+        refreshButton.disabled = !refreshAvailable;
+      }
+    }
+
+    window.addEventListener("message", (event) => {
+      const message = event.data;
+      if (event.source !== window.parent || message?.jsonrpc !== "2.0") return;
+      if (message.method === "ui/notifications/tool-result") render(message.params);
+      if (message.method === "ui/notifications/host-context-changed" && message.params?.theme) {
+        document.documentElement.dataset.theme = message.params.theme;
+      }
+      if (message.method === "ui/resource-teardown") {
+        clearInterval(timer);
+        refreshAvailable = false;
+      }
+      if (message.method && "id" in message) {
+        send({ id: message.id, result: {} });
+        return;
+      }
+      const reply = pending.get(message.id);
+      if (!reply) return;
+      clearTimeout(reply.timeout);
+      pending.delete(message.id);
+      if (message.error) reply.reject(new Error("请求失败"));
+      else reply.resolve(message.result);
+    });
+
+    refreshButton.addEventListener("click", refresh);
+    document.addEventListener("visibilitychange", refresh);
+    request("ui/initialize", {
+      protocolVersion: "2026-01-26",
+      appInfo: { name: "Codex Token Overlay", version: "0.1.0" },
+      appCapabilities: { availableDisplayModes: ["inline", "fullscreen"] }
+    }).then(({ hostCapabilities, hostContext }) => {
+      refreshAvailable = Boolean(hostCapabilities?.serverTools);
+      if (hostContext?.theme) document.documentElement.dataset.theme = hostContext.theme;
+      send({ method: "ui/notifications/initialized" });
+      new ResizeObserver(() => {
+        send({ method: "ui/notifications/size-changed", params: { height: document.body.offsetHeight } });
+      }).observe(document.body);
+      if (refreshAvailable) timer = setInterval(refresh, 5000);
+    }).catch(() => { status.textContent = "无法连接 Codex 用量面板。"; });
+  </script>
+</body>
+</html>

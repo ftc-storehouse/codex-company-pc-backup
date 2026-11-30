@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "en-US",
+    "locale": "en-US"
+  },
+  "basics": {
+    "name": "Alex Carter",
+    "phone": "(206) 555-0182",
+    "email": "alex.carter@gmail.com",
+    "city": "Seattle, WA",
+    "linkedin": "linkedin.com/in/alexcarter",
+    "github": "github.com/alexcarter",
+    "website": "",
+    "target_title": "Senior Software Engineer",
+    "target_level": "Senior (L5)",
+    "target_industry": "Technology / SaaS",
+    "target_city": "Seattle, WA / Remote (US)",
+    "availability": "2 weeks"
+  },
+  "summary": "Senior backend engineer with 7 years building distributed systems at scale; cut p99 latency 42% and owned services handling 50k+ QPS for 30M+ users.",
+  "skills": {
+    "primary": [
+      "Go",
+      "Java",
+      "Python",
+      "Distributed Systems",
+      "Kubernetes",
+      "AWS",
+      "PostgreSQL",
+      "Kafka",
+      "gRPC",
+      "System Design"
+    ],
+    "secondary": [
+      "Redis",
+      "Terraform",
+      "GraphQL",
+      "CI/CD",
+      "Observability (Datadog)",
+      "Microservices"
+    ]
+  },
+  "work": [
+    {
+      "company": "Stripe",
+      "title": "Senior Software Engineer",
+      "city": "Seattle, WA",
+      "start": "2021-04",
+      "end": "present",
+      "bullets": [
+        "Led the redesign of the payments ledger service in Go, cutting p99 latency 42% (180ms to 105ms) under 50k+ QPS",
+        "Architected an idempotent Kafka event-processing pipeline, eliminating an estimated $2M/yr in duplicate-charge incidents",
+        "Drove migration of 40+ microservices to Kubernetes, reducing deploy time from 35min to 6min and infra cost 18%",
+        "Mentored 5 engineers and authored the on-call runbook, improving service SLA from 99.9% to 99.99%"
+      ]
+    },
+    {
+      "company": "Expedia Group",
+      "title": "Software Engineer II",
+      "city": "Seattle, WA",
+      "start": "2018-07",
+      "end": "2021-03",
+      "bullets": [
+        "Built a real-time pricing API in Java/Spring serving 30M+ daily users at 99.95% availability",
+        "Optimized PostgreSQL query paths and Redis caching, reducing average response time 60% (320ms to 130ms)",
+        "Shipped A/B-tested checkout improvements that lifted conversion 11% and added $14M in annual revenue"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "ratel (open-source rate limiter)",
+      "role": "Creator & Maintainer",
+      "start": "2020-01",
+      "end": "present",
+      "context": "Distributed token-bucket rate limiter for Go services",
+      "actions": "Designed the algorithm, built Redis-backed storage, wrote benchmarks and documentation",
+      "impact": "2.1k+ GitHub stars; adopted in production by 3 mid-size SaaS companies"
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Washington",
+      "degree": "B.S.",
+      "major": "Computer Science",
+      "city": "Seattle, WA",
+      "start": "2014-09",
+      "end": "2018-06"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect - Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2022-05"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Native"
+    },
+    {
+      "language": "Spanish",
+      "proficiency": "Professional working"
+    }
+  ],
+  "links": []
+}

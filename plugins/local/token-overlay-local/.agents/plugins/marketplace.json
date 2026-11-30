@@ -1,0 +1,12 @@
+{
+  "name": "token-overlay-local",
+  "interface": { "displayName": "Token Overlay 本地插件" },
+  "plugins": [
+    {
+      "name": "codex-token-overlay",
+      "source": { "source": "local", "path": "./codex-token-overlay" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

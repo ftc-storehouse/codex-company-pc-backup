@@ -1,0 +1,4 @@
+interface:
+  display_name: "MCU 硬件与固件开发"
+  short_description: "按目标芯片设计可读的原理图、可装配的 PCB，并验证固件与实板功能"
+  default_prompt: "使用 $mcu-project-agent，按本项目的芯片、接口与机械要求完成硬件或固件开发，检查设计图和验证结果。"

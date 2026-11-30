@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "task-token-usage": {
+      "command": "python",
+      "args": ["./scripts/server.py"],
+      "cwd": ".",
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

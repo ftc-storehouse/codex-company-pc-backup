@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "en-US",
+    "locale": "en-US"
+  },
+  "basics": {
+    "name": "Daniel Okafor",
+    "phone": "(312) 555-0176",
+    "email": "daniel.okafor@gmail.com",
+    "city": "Chicago, IL",
+    "linkedin": "linkedin.com/in/danielokafor",
+    "github": "github.com/danielokafor",
+    "website": "",
+    "target_title": "Data Scientist",
+    "target_level": "Mid / Senior",
+    "target_industry": "Technology / Marketplace",
+    "target_city": "Chicago, IL / Remote (US)",
+    "availability": "Immediate"
+  },
+  "summary": "Data scientist with 5 years in experimentation and ML for marketplaces; built models and A/B frameworks that drove $20M+ in measured impact.",
+  "skills": {
+    "primary": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Causal Inference",
+      "A/B Testing",
+      "Experiment Design",
+      "Statistics",
+      "PyTorch",
+      "Spark",
+      "Data Visualization"
+    ],
+    "secondary": [
+      "scikit-learn",
+      "Airflow",
+      "dbt",
+      "Tableau",
+      "XGBoost",
+      "Bayesian Methods"
+    ]
+  },
+  "work": [
+    {
+      "company": "Uber",
+      "title": "Data Scientist II",
+      "city": "Chicago, IL",
+      "start": "2021-05",
+      "end": "present",
+      "bullets": [
+        "Built a churn-prediction model (XGBoost) that improved targeting precision 27% and saved $9M in annual retention spend",
+        "Designed the experimentation platform's variance-reduction (CUPED) layer, cutting required sample sizes 35%",
+        "Led causal-inference analysis on pricing changes, informing a rollout that increased contribution margin 6%",
+        "Partnered with engineering to productionize 4 models on Spark/Airflow serving 10M+ daily predictions"
+      ]
+    },
+    {
+      "company": "Groupon",
+      "title": "Data Analyst",
+      "city": "Chicago, IL",
+      "start": "2019-06",
+      "end": "2021-04",
+      "bullets": [
+        "Developed SQL and Python pipelines feeding executive dashboards used weekly by 50+ stakeholders",
+        "Ran 40+ A/B tests on email and on-site placements, lifting conversion 14% across the marketing funnel",
+        "Automated a forecasting workflow that reduced manual reporting time 70% (12 hrs/wk to 3.5 hrs/wk)"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Kaggle: Marketplace Demand Forecasting",
+      "role": "Competitor",
+      "start": "2022-02",
+      "end": "2022-04",
+      "context": "Time-series demand forecasting competition",
+      "actions": "Engineered features, ensembled LightGBM and temporal models, tuned with cross-validation",
+      "impact": "Top 3% finish (28th of 3,400 teams)"
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Illinois Urbana-Champaign",
+      "degree": "M.S.",
+      "major": "Statistics",
+      "city": "Champaign, IL",
+      "start": "2017-08",
+      "end": "2019-05"
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Native"
+    }
+  ],
+  "links": []
+}

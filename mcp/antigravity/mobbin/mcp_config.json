@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mobbin": {
+      "serverUrl": "https://REPLACE_WITH_MCP_ENDPOINT"
+    }
+  }
+}

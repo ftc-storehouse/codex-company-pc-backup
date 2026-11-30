@@ -1,0 +1,23 @@
+{
+  "name": "task-token-usage",
+  "version": "0.1.0",
+  "description": "查看 Codex 每个任务累计消耗的 token，并提供明细与汇总排行。",
+  "author": {
+    "name": "CheFng",
+    "url": "https://github.com/CheFng"
+  },
+  "homepage": "https://github.com/CheFng/codex-task-token-usage#readme",
+  "repository": "https://github.com/CheFng/codex-task-token-usage",
+  "license": "MIT",
+  "keywords": ["codex", "token-usage", "mcp", "productivity"],
+  "interface": {
+    "displayName": "任务 Token 用量",
+    "shortDescription": "查看每个 Codex 任务的 token 消耗",
+    "longDescription": "只读分析 Codex 本地任务状态，按任务展示累计 token，并提供单任务输入、缓存、输出、推理 token 明细和总体排行。",
+    "developerName": "CheFng",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": "查看最近每个任务消耗的 token，并按消耗量从高到低排列。"
+  },
+  "mcpServers": "./.mcp.json"
+}

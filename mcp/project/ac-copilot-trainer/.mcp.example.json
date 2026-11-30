@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "repo-knowledge": {
+      "command": "bash",
+      "args": [
+        "scripts/mcp/repo-knowledge.sh"
+      ],
+      "env": {
+        "REPO_KNOWLEDGE_DB": "ABSOLUTE_REPO_KNOWLEDGE_DB_PATH"
+      }
+    },
+    "agentic-memory": {
+      "command": "bash",
+      "args": [
+        "scripts/mcp/agentic-memory.sh"
+      ]
+    }
+  }
+}

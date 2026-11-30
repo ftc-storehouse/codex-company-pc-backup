@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "codex-token-overlay": {
+      "command": "python",
+      "args": ["-u", "-X", "utf8", "./scripts/server.py"],
+      "cwd": "."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "chefng-codex-tools",
+  "interface": {
+    "displayName": "CheFng Codex Tools"
+  },
+  "plugins": [
+    {
+      "name": "task-token-usage",
+      "source": {
+        "source": "local",
+        "path": "./plugins/task-token-usage"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

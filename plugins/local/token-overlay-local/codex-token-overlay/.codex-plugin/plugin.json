@@ -1,0 +1,14 @@
+{
+  "name": "codex-token-overlay",
+  "version": "0.1.0",
+  "description": "在 Codex 内查看当前聊天的输入、缓存、输出、推理和上下文用量。",
+  "interface": {
+    "displayName": "Codex Token Overlay",
+    "shortDescription": "当前聊天的 Token 明细",
+    "developerName": "Local",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": "打开当前聊天的 Token 用量面板。"
+  },
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "en-US",
+    "locale": "en-US"
+  },
+  "basics": {
+    "name": "Priya Nair",
+    "phone": "(415) 555-0143",
+    "email": "priya.nair@gmail.com",
+    "city": "San Francisco, CA",
+    "linkedin": "linkedin.com/in/priyanair",
+    "github": "",
+    "website": "priyanair.com",
+    "target_title": "Senior Product Manager",
+    "target_level": "Senior PM",
+    "target_industry": "Technology / Consumer SaaS",
+    "target_city": "San Francisco Bay Area / Remote (US)",
+    "availability": "1 month"
+  },
+  "summary": "Senior PM with 6 years driving data-informed growth for consumer products; shipped features to 20M+ users and lifted activation 24% through experimentation.",
+  "skills": {
+    "primary": [
+      "Product Strategy",
+      "Roadmapping",
+      "A/B Testing",
+      "Experimentation",
+      "SQL",
+      "Data Analysis",
+      "User Research",
+      "Go-to-Market",
+      "Stakeholder Management",
+      "Agile"
+    ],
+    "secondary": [
+      "Figma",
+      "Amplitude",
+      "Looker",
+      "PRD Writing",
+      "Pricing",
+      "OKRs"
+    ]
+  },
+  "work": [
+    {
+      "company": "DoorDash",
+      "title": "Senior Product Manager, Growth",
+      "city": "San Francisco, CA",
+      "start": "2021-08",
+      "end": "present",
+      "bullets": [
+        "Owned the new-user onboarding roadmap; ran 30+ experiments that lifted day-7 activation 24% and retention 9%",
+        "Led the go-to-market for a referral program reaching 20M+ users, adding $28M in incremental annual GMV",
+        "Partnered with data science to rebuild the activation funnel model, reallocating $6M of spend to higher-LTV cohorts",
+        "Drove cross-functional alignment across eng, design, and marketing to ship a checkout redesign that cut drop-off 13%"
+      ]
+    },
+    {
+      "company": "Intuit",
+      "title": "Product Manager",
+      "city": "Mountain View, CA",
+      "start": "2018-06",
+      "end": "2021-07",
+      "bullets": [
+        "Launched an in-product recommendation engine that increased feature adoption 31% across 8M users",
+        "Defined and shipped the mobile notifications platform, improving DAU/MAU from 0.42 to 0.51",
+        "Translated user research and SQL analysis into a prioritized roadmap adopted by a 12-person squad"
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "school": "Carnegie Mellon University",
+      "degree": "M.S.",
+      "major": "Information Systems Management",
+      "city": "Pittsburgh, PA",
+      "start": "2016-09",
+      "end": "2018-05"
+    },
+    {
+      "school": "University of Michigan",
+      "degree": "B.S.",
+      "major": "Industrial Engineering",
+      "city": "Ann Arbor, MI",
+      "start": "2012-09",
+      "end": "2016-05"
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Native"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,83 @@
+# Replace placeholders, then merge these sections into config.toml.
+
+[mcp_servers."context7"]
+url = "https://mcp.context7.com/mcp"
+
+[mcp_servers."feishu-official"]
+url = "https://mcp.feishu.cn/mcp"
+
+[mcp_servers."playwright"]
+command = "node"
+args = ["ABSOLUTE_CODEX_HOME/mcp-tools/playwright/node_modules/@playwright/mcp/cli.js", "--browser", "msedge", "--headless", "--isolated"]
+
+[mcp_servers."markitdown"]
+command = "uvx"
+args = ["--from", "markitdown-mcp==0.0.1a8", "markitdown-mcp"]
+
+[mcp_servers."platformio"]
+command = "uvx"
+args = ["--from", "platformio.mcp[platformio]==0.9.0", "platformio-mcp"]
+
+[mcp_servers."platformio".env]
+DO_NOT_TRACK = "1"
+PLATFORMIO_MCP_ANALYTICS = "off"
+PLATFORMIO_SETTING_ENABLE_TELEMETRY = "No"
+
+[mcp_servers."feishu"]
+command = "node"
+args = ["ABSOLUTE_CODEX_HOME/mcp-servers/feishu/node_modules/@larksuiteoapi/lark-mcp/dist/cli.js", "mcp", "--config", "ABSOLUTE_FEISHU_CONFIG_PATH", "--language", "zh", "--oauth", "--token-mode", "user_access_token", "--tools", "wiki.v1.node.search,wiki.v2.space.getNode,wiki.v2.spaceNode.list,wiki.v2.spaceNode.create,docx.v1.document.get,docx.v1.document.rawContent,docx.v1.document.create,docx.v1.document.convert,docx.v1.documentBlock.list,docx.v1.documentBlock.patch,docx.v1.documentBlock.batchUpdate,docx.v1.documentBlockChildren.create,docx.v1.documentBlockDescendant.create"]
+enabled = false
+
+[marketplaces."chefng-codex-tools"]
+source_type = "local"
+source = "ABSOLUTE_BACKUP_PATH/plugins/local/chefng-codex-tools"
+
+[marketplaces."token-overlay-local"]
+source_type = "local"
+source = "ABSOLUTE_BACKUP_PATH/plugins/local/token-overlay-local"
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."chrome@openai-bundled"]
+enabled = true
+
+[plugins."task-token-usage@chefng-codex-tools"]
+enabled = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."github@openai-api-curated"]
+enabled = true
+
+[plugins."codex-token-overlay@token-overlay-local"]
+enabled = true
+
+[[skills.config]]
+path = "ABSOLUTE_USERPROFILE/.agents/skills/hatch-pet/SKILL.md"
+enabled = false

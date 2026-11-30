@@ -1,0 +1,4 @@
+interface:
+  display_name: "SIM-RIG 评估结果"
+  short_description: "按 SIM-RIG 飞书项目惯例撰写、整理和复核工程评估结果"
+  default_prompt: "用 $sim-rig-evaluation-results 根据任务验收标准和实测证据整理本次评估结果，开发过程按版本与产物对照表写全。"

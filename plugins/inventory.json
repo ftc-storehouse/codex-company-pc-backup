@@ -1,0 +1,531 @@
+{
+  "codex": [
+    {
+      "id": "task-token-usage@chefng-codex-tools",
+      "cache_key": "0.1.0",
+      "version": "0.1.0",
+      "enabled_in_config": true,
+      "local_marketplace": "chefng-codex-tools",
+      "skills": [],
+      "mcp": {
+        "task-token-usage": [
+          {
+            "file": ".mcp.json",
+            "transport": "stdio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github@openai-api-curated",
+      "cache_key": "981b02c0",
+      "version": "0.1.12",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [],
+      "mcp": {
+        "github": [
+          {
+            "file": ".mcp.json",
+            "transport": "remote"
+          }
+        ]
+      }
+    },
+    {
+      "id": "browser@openai-bundled",
+      "cache_key": "26.1120.50957",
+      "version": "26.1120.50957",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [],
+      "mcp": {}
+    },
+    {
+      "id": "chrome@openai-bundled",
+      "cache_key": "26.1120.50957",
+      "version": "26.1120.50957",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [],
+      "mcp": {}
+    },
+    {
+      "id": "chrome@openai-bundled",
+      "cache_key": "latest",
+      "version": "26.1120.50957",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [],
+      "mcp": {}
+    },
+    {
+      "id": "codex-app-tools@openai-bundled",
+      "cache_key": "26.1120.50957",
+      "version": "26.1120.50957",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [],
+      "mcp": {
+        "codex_app": [
+          {
+            "file": ".mcp.json",
+            "transport": "stdio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "computer-use@openai-bundled",
+      "cache_key": "26.1120.50957",
+      "version": "26.1120.50957",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [
+        "computer-use"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "unified-computer-use@openai-bundled",
+      "cache_key": "26.1120.50957",
+      "version": "26.1120.50957",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [],
+      "mcp": {
+        "cua_repl": [
+          {
+            "file": ".mcp.json",
+            "transport": "stdio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "visualize@openai-bundled",
+      "cache_key": "1.0.114",
+      "version": "1.0.114",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [
+        "visualize"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "github@openai-curated-remote",
+      "cache_key": "0.1.13-77c10e110b37",
+      "version": "0.1.13-77c10e110b37",
+      "enabled_in_config": null,
+      "local_marketplace": null,
+      "skills": [],
+      "mcp": {}
+    },
+    {
+      "id": "openai-templates@openai-curated-remote",
+      "cache_key": "0.1.1",
+      "version": "0.1.1",
+      "enabled_in_config": null,
+      "local_marketplace": null,
+      "skills": [
+        "artifact-template-analytics-dashboard",
+        "artifact-template-business-review",
+        "artifact-template-design-report",
+        "artifact-template-experiment-analysis",
+        "artifact-template-financial-budget",
+        "artifact-template-investment-committee-memo",
+        "artifact-template-legal-memorandum",
+        "artifact-template-market-trends-report",
+        "artifact-template-minimal-letterhead",
+        "artifact-template-operating-calendar",
+        "artifact-template-operating-review",
+        "artifact-template-project-kickoff",
+        "artifact-template-project-tracker",
+        "artifact-template-sales-pipeline",
+        "artifact-template-simple-dark-mode",
+        "artifact-template-simple-light-mode",
+        "artifact-template-strategy-memorandum",
+        "artifact-template-system-design",
+        "artifact-template-team-alignment",
+        "artifact-template-three-statement-forecast"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "pages@openai-curated-remote",
+      "cache_key": "0.1.26",
+      "version": "0.1.26",
+      "enabled_in_config": null,
+      "local_marketplace": null,
+      "skills": [
+        "maintain-space",
+        "manage-schedules",
+        "organize-space",
+        "write-page"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "plugin-management@openai-curated-remote",
+      "cache_key": "0.1.0",
+      "version": "0.1.0",
+      "enabled_in_config": null,
+      "local_marketplace": null,
+      "skills": [
+        "plugin-management"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "sites@openai-curated-remote",
+      "cache_key": "1.1.7",
+      "version": "1.1.7",
+      "enabled_in_config": null,
+      "local_marketplace": null,
+      "skills": [
+        "sites",
+        "sites-remix"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "visualize@openai-curated-remote",
+      "cache_key": "1.0.109",
+      "version": "1.0.109",
+      "enabled_in_config": null,
+      "local_marketplace": null,
+      "skills": [
+        "visualize"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "work-pets@openai-curated-remote",
+      "cache_key": "0.1.6",
+      "version": "0.1.6",
+      "enabled_in_config": null,
+      "local_marketplace": null,
+      "skills": [
+        "create-pet",
+        "pets",
+        "update-pet"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "documents@openai-primary-runtime",
+      "cache_key": "26.1123.11515",
+      "version": "26.1123.11515",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [
+        "documents"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "pdf@openai-primary-runtime",
+      "cache_key": "26.1123.11515",
+      "version": "26.1123.11515",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [
+        "pdf"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "presentations@openai-primary-runtime",
+      "cache_key": "26.1123.11515",
+      "version": "26.1123.11515",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [
+        "presentations"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "spreadsheets@openai-primary-runtime",
+      "cache_key": "26.1123.11515",
+      "version": "26.1123.11515",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [
+        "excel-live-control",
+        "spreadsheets"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "template-creator@openai-primary-runtime",
+      "cache_key": "26.1123.11515",
+      "version": "26.1123.11515",
+      "enabled_in_config": true,
+      "local_marketplace": null,
+      "skills": [
+        "template-creator"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "codex-token-overlay@token-overlay-local",
+      "cache_key": "0.1.0",
+      "version": "0.1.0",
+      "enabled_in_config": true,
+      "local_marketplace": "token-overlay-local",
+      "skills": [],
+      "mcp": {
+        "codex-token-overlay": [
+          {
+            "file": ".mcp.json",
+            "transport": "stdio"
+          }
+        ]
+      }
+    }
+  ],
+  "antigravity": [
+    {
+      "id": "android-cli-plugin",
+      "version": "1.0.16625370",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        ".",
+        "compose-preview",
+        "device-hub"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "browse",
+      "version": "0.3.0",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "browse"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "chrome-devtools-plugin",
+      "version": "1.10.1",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "a11y-debugging",
+        "chrome-devtools",
+        "cookie-debugging",
+        "debug-optimize-lcp",
+        "memory-leak-debugging",
+        "troubleshooting"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "firebase",
+      "version": "1.0.3",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "extension_to_functions_codebase",
+        "firebase_ai_logic_basics",
+        "firebase_app_hosting_basics",
+        "firebase_auth_basics",
+        "firebase_basics",
+        "firebase_crashlytics",
+        "firebase_data_connect_basics",
+        "firebase_firestore",
+        "firebase_hosting_basics",
+        "firebase_remote_config_basics",
+        "firebase_security_rules_auditor",
+        "firestore_rules_creation",
+        "xcode_project_setup"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "gdocs",
+      "version": "0.0.9",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "gdocs"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "google-antigravity-sdk",
+      "version": "0.0.9",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "google-antigravity-sdk"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "gsheets",
+      "version": "0.0.8",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "gsheets"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "gslides",
+      "version": "0.0.8",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "gslides"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "linear",
+      "version": "1.0.0-agy.4dbbe23f",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [],
+      "mcp": {
+        "linear": [
+          {
+            "file": "mcp_config.json",
+            "transport": "remote"
+          }
+        ]
+      }
+    },
+    {
+      "id": "migrated-settings",
+      "version": "1.0.0",
+      "explicit_enabled": true,
+      "local_manifest": true,
+      "skills": [
+        "caveman",
+        "easyeda-api",
+        "gh-address-comments",
+        "hindsight-coding-agent",
+        "kicad-cli-verification",
+        "megacave",
+        "ponytail",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review",
+        "systematic-debugging",
+        "ultracave",
+        "zener-language"
+      ],
+      "mcp": {
+        "context7": [
+          {
+            "file": "mcp_config.json",
+            "transport": "remote"
+          }
+        ],
+        "playwright": [
+          {
+            "file": "mcp_config.json",
+            "transport": "stdio"
+          }
+        ],
+        "markitdown": [
+          {
+            "file": "mcp_config.json",
+            "transport": "stdio"
+          }
+        ],
+        "platformio": [
+          {
+            "file": "mcp_config.json",
+            "transport": "stdio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mobbin",
+      "version": "1.5.0",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "best-practices",
+        "plain-writing",
+        "redesign-screen",
+        "search"
+      ],
+      "mcp": {
+        "mobbin": [
+          {
+            "file": "mcp.json",
+            "transport": "remote"
+          },
+          {
+            "file": "mcp_config.json",
+            "transport": "remote"
+          }
+        ]
+      }
+    },
+    {
+      "id": "robotics",
+      "version": "0.1.12",
+      "explicit_enabled": null,
+      "local_manifest": true,
+      "skills": [
+        "accelerated",
+        "blender-creation",
+        "fr3-duo-control",
+        "gui",
+        "i2rt-yam-bringup",
+        "i2rt-yam-ik",
+        "iteration",
+        "motion-planning",
+        "mujoco-audit",
+        "mujoco-playground",
+        "mujoco-playground-rl",
+        "mujoco-showcase-shot",
+        "mujoco-studio-sidecar",
+        "parity",
+        "python",
+        "rendering",
+        "rgb-object-localization",
+        "share-example",
+        "sim2real-gauntlet",
+        "sim2real-iteration",
+        "so101-bringup",
+        "so101-calibration",
+        "spec_editing",
+        "studio",
+        "visual-servoing"
+      ],
+      "mcp": {}
+    },
+    {
+      "id": "swarm",
+      "version": null,
+      "explicit_enabled": true,
+      "local_manifest": false,
+      "skills": [],
+      "mcp": {}
+    }
+  ],
+  "antigravity_sidecars": [
+    "android-cli-plugin/compose-preview",
+    "android-cli-plugin/device-hub",
+    "robotics/mujoco_studio",
+    "swarm/swarm_board"
+  ],
+  "claude_marketplaces": {
+    "claude-plugins-official": "anthropics/claude-plugins-official"
+  },
+  "claude_installed_plugin_records": [],
+  "cursor_local_plugins": []
+}

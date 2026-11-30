@@ -1,0 +1,49 @@
+{
+  "orca-status": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "C:/Users/H/.orca/agent-hooks/antigravity-pre-invocation.cmd",
+        "timeout": 10
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "C:/Users/H/.orca/agent-hooks/antigravity-post-invocation.cmd",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "C:/Users/H/.orca/agent-hooks/antigravity-stop.cmd",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "C:/Users/H/.orca/agent-hooks/antigravity-pre-tool-use.cmd",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "C:/Users/H/.orca/agent-hooks/antigravity-post-tool-use.cmd",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

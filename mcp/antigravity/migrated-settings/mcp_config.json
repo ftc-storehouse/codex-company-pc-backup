@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "playwright": {
+      "command": "node",
+      "args": [
+        "ABSOLUTE_CODEX_HOME/mcp-tools/playwright/node_modules/@playwright/mcp/cli.js",
+        "--browser",
+        "msedge",
+        "--headless",
+        "--isolated"
+      ]
+    },
+    "markitdown": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "markitdown-mcp==0.0.1a8",
+        "markitdown-mcp"
+      ]
+    },
+    "platformio": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "platformio.mcp[platformio]==0.9.0",
+        "platformio-mcp"
+      ],
+      "env": {
+        "DO_NOT_TRACK": "1",
+        "PLATFORMIO_MCP_ANALYTICS": "off",
+        "PLATFORMIO_SETTING_ENABLE_TELEMETRY": "No"
+      }
+    }
+  }
+}

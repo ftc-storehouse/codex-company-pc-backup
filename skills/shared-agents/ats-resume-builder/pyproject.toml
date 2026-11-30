@@ -1,0 +1,19 @@
+[project]
+name = "ats-resume-builder"
+version = "0.1.0"
+description = "Local-first ATS resume builder and exporter for ResumeIR JSON."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sixing (Miles) Liu", email = "lanepaige247@gmail.com" }]
+keywords = ["resume", "ats", "job-search", "resume-builder", "python", "local-first"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]
+
+[tool.pytest.ini_options]
+addopts = ["--import-mode=importlib"]
